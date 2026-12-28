@@ -3,6 +3,7 @@ Portafolio de 10 prácticas defensivas en entorno Linux ligero (antiX Linux, sin
 Alcance y honestidad profesional: Este repositorio demuestra fundamentos de administración defensiva y análisis en consola orientados a roles SOC Tier 1 / Junior Blue Team o diagnósticos básicos de host. No sustituye telemetría centralizada (SIEM/EDR), reglas de detección en producción ni auditorías formales de cumplimiento.
 Trazabilidad, coherencia y anonimización.
 
+
 Nota: Se incorporó el anexo `00-verificacion-post-arranque/REPORTE.md` como contexto previo fuera del lote base `01-` a `10-`.
 ·	Numeración unificada: Carpetas 01- a 10- (se corrige el desfase original donde la práctica 4 figuraba como N° 20).
 ·	Anonimización: Nombres de usuario, rutas personales, configuraciones locales, hashes de sistema y direcciones IP de sesión/enlace fueron sanitizadas antes de publicar.
@@ -37,7 +38,7 @@ Estructura del repositorio
 └── 10-respuesta-incidente-ir/
     └── REPORTE.md
 
-#Índice de prácticas.#
+Índice de prácticas.
 
 
 0.  Anexo: Verificación de integridad post-arranque — Contexto previo de arranque
