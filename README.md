@@ -37,8 +37,7 @@ Estructura del repositorio
 └── 10-respuesta-incidente-ir/
     └── REPORTE.md
 
-Índice de prácticas.
-
+Índice de prácticas.#
 0.  Anexo: Verificación de integridad post-arranque — Contexto previo de arranque
 1.	Auditoría defensiva y escaneo de puertos locales (ss) — MITRE ATT&CK: T1049
 2.	Auditoría y lectura de bitácoras con lnav (entorno sin systemd) — MITRE ATT&CK: T1082
