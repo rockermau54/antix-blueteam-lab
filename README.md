@@ -2,7 +2,6 @@ Laboratorio Defensivo Blue Team — antiX Linux (antix1)
 Portafolio de 10 prácticas defensivas en entorno Linux ligero (antiX Linux, sin systemd) enfocado en triage de host, inspección de sockets, lectura de bitácoras, análisis de procesos, monitoreo por interfaz, captura de paquetes, revisión de firmas/anomalías, control de integridad con SHA-256, automatización en Bash y simulación de respuesta a incidentes.
 Alcance y honestidad profesional: Este repositorio demuestra fundamentos de administración defensiva y análisis en consola orientados a roles SOC Tier 1 / Junior Blue Team o diagnósticos básicos de host. No sustituye telemetría centralizada (SIEM/EDR), reglas de detección en producción ni auditorías formales de cumplimiento.
 Trazabilidad, coherencia y anonimización.
-
 Nota: Se incorporó el anexo `00-verificacion-post-arranque/REPORTE.md` como contexto previo fuera del lote base `01-` a `10-`.
 ·	Numeración unificada: Carpetas 01- a 10- (se corrige el desfase original donde la práctica 4 figuraba como N° 20).
 ·	Anonimización: Nombres de usuario, rutas personales, configuraciones locales, hashes de sistema y direcciones IP de sesión/enlace fueron sanitizadas antes de publicar.
