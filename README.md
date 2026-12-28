@@ -39,7 +39,7 @@ Estructura del repositorio
 
 Índice de prácticas.
 
-0. Anexo: Verificación de integridad post-arranque — Contexto previo de arranque
+0.  Anexo: Verificación de integridad post-arranque — Contexto previo de arranque
 1.	Auditoría defensiva y escaneo de puertos locales (ss) — MITRE ATT&CK: T1049
 2.	Auditoría y lectura de bitácoras con lnav (entorno sin systemd) — MITRE ATT&CK: T1082
 3.	Análisis de procesos y demonio DHCP (runit / dhcpcd) — MITRE ATT&CK: T1057, T1049
